@@ -1,0 +1,44 @@
+{
+  "name": "sensitive-browser",
+  "version": "0.1.0",
+  "description": "CLI tool for executing sensitive browser actions with human review",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "sensitive-browser": "./bin/sensitive-browser.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "browser",
+    "automation",
+    "playwright",
+    "agent",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.35.0",
+    "commander": "^12.0.0",
+    "playwright": "^1.50.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.0.0"
+  },
+  "peerDependencies": {
+    "agent-browser": ">=0.1.0"
+  },
+  "peerDependenciesMeta": {
+    "agent-browser": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

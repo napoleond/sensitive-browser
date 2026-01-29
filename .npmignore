@@ -1,0 +1,15 @@
+# Source files (dist is published)
+src/
+tsconfig.json
+
+# Development
+.github/
+examples/
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
