@@ -19,8 +19,20 @@
     "agent",
     "cli"
   ],
-  "author": "",
+  "author": "napoleond",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/napoleond/sensitive-browser.git"
+  },
+  "bugs": {
+    "url": "https://github.com/napoleond/sensitive-browser/issues"
+  },
+  "homepage": "https://github.com/napoleond/sensitive-browser#readme",
+  "files": [
+    "dist",
+    "bin"
+  ],
   "dependencies": {
     "@anthropic-ai/sdk": "^0.35.0",
     "commander": "^12.0.0",
