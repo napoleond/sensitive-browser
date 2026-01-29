@@ -1,3 +1,5 @@
+test-creds.json
+
 # Dependencies
 node_modules/
 
@@ -7,6 +9,7 @@ dist/
 # Environment
 .env
 .env.local
+.venv/
 
 # IDE
 .idea/
